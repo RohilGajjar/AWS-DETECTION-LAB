@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is git-ignored.
+alert_email     = "you@example.com"
+protected_users = ["omen-admin"] # your own IAM admin user
+auto_remediate  = true
